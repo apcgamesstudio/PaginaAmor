@@ -142,7 +142,7 @@ function playFinalSequence() {
 
 //EN MOVIL
 
-let touchStartX = 0;
+/*let touchStartX = 0;
 let touchEndX = 0;
 
 document.addEventListener("touchstart", (e) => {
@@ -177,7 +177,7 @@ function handleSwipe() {
 
     }
 }
-
+*/
 function activateClimaxMode() {
 
     clearInterval(petalInterval);
