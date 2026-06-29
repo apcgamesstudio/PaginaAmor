@@ -1,0 +1,472 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Ti ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Música -->
+
+    <audio id="music" loop>
+
+        <source src="music/cancion.mp3" type="audio/mpeg">
+
+    </audio>
+
+    <!-- Fondo animado -->
+
+    <div id="background"></div>
+
+    <canvas id="particles"></canvas>
+
+    <!-- Pétalos -->
+
+    <div id="petals"></div>
+
+    <!-- Corazones -->
+
+    <div id="hearts"></div>
+
+    <!-- Cursor Hearts -->
+
+    <div id="cursor-hearts"></div>
+
+    <!-- Loader -->
+
+    <section id="loader">
+
+        <div class="loader-content">
+
+            <div class="heart-loader">
+                ❤️
+            </div>
+
+            <h2>Cargando nuestra historia...</h2>
+
+        </div>
+
+    </section>
+
+    <!-- HOME -->
+
+    <section class="screen active" id="home">
+
+        <div class="overlay"></div>
+
+        <div class="content">
+
+            <h1 class="title">
+
+                ❤️
+
+                <br>
+
+                Te Quiero Mucho
+
+            </h1>
+
+            <img class="cover-photo"
+                 src="img/portada.jpg">
+
+            <p class="subtitle">
+
+                Hay personas que llegan a nuestra vida...
+
+                y otras que la cambian para siempre.
+
+            </p>
+
+            <button id="startBtn">
+
+                Comenzar
+
+                <i class="fa-solid fa-heart"></i>
+
+            </button>
+
+            <div id="progressContainer">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CAPITULO 1 -->
+
+    <section class="screen hidden story chapter" id="chapter1">
+
+        <div class="story-container">
+
+            <img src="img/foto1.jpg">
+
+            <div class="text-box">
+
+                <h2>Nuestro Inicio ❤️</h2>
+
+                <p class="typewriter">
+
+                    Desde el primer momento supe que había algo especial en ti.
+                    Cada conversación...
+                    Cada sonrisa...
+                    Cada instante...
+                    Te fuiste metiendo en mi corazón...
+
+                </p>
+
+            </div>
+
+            <div class="navigation">
+
+                <button class="previous">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                </button>
+
+                <span class="pageIndicator">
+
+                    1 / 5
+
+                </span>
+
+                <button class="next">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CAPITULO 2 -->
+
+    <section class="screen hidden story chapter" id="chapter2">
+
+        <div class="letter">
+
+            <img src="img/foto2.jpg">
+
+            <div class="paper">
+
+                <h2>Lo que más me gusta de ti</h2>
+
+                <p class="typewriter">
+
+                    Me gusta tu sonrisa cuando te ríes sin darte cuenta.
+                    Me gusta tu forma de ver las cosas.
+                    Me gusta cómo me haces sentir cuando estoy contigo.
+                    Pero sobre todo, me gusta que seas tú.
+                    No solo me gustas, ME ENCANTAS
+                </p>
+
+            </div>
+
+            <div class="navigation">
+
+                <button class="previous">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                </button>
+
+                <span class="pageIndicator">
+
+                    2 / 5
+
+                </span>
+
+                <button class="next">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CAPITULO 3 -->
+
+    <section class="screen hidden story chapter" id="chapter3">
+
+        <div class="counter-container">
+
+            <h2>
+
+                Todo este tiempo juntos ❤️
+
+            </h2>
+
+            <div id="relationshipCounter">
+
+                <h1>
+
+                    ❤️
+
+                    0 días
+
+                </h1>
+
+                <p class="typewriter">
+
+                    Quería que supieras lo importante que eres para mí.
+                    No importa dónde estemos.
+                    Mientras sea contigo...
+                    siempre será mi lugar favorito.
+                    Gracias por existir.
+
+                </p>
+
+            </div>
+
+            <img src="img/foto3.jpg">
+
+            <div class="navigation">
+
+                <button class="previous">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                </button>
+
+                <span class="pageIndicator">
+
+                    3 / 5
+
+                </span>
+
+                <button class="next">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CAPITULO 4 -->
+
+    <section class="screen hidden story chapter" id="chapter4">
+
+        <div class="story-container">
+
+            <img src="img/foto4.jpg">
+
+            <div class="text-box">
+
+                <h2>Te extraño demasiado</h2>
+
+                <p class="typewriter">
+
+                    Aunque no estemos juntos todos los días...
+                    Siempre estás presente en cada uno de mis pensamientos.
+                    Te extraño incluso cuando acabamos de despedirnos.
+                    Porque contigo...
+                    cualquier momento siempre parece demasiado corto.
+
+                </p>
+
+            </div>
+
+            <div class="navigation">
+
+                <button class="previous">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                </button>
+
+                <span class="pageIndicator">
+
+                    4 / 5
+
+                </span>
+
+                <button class="next">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CAPITULO 5 -->
+
+    <section class="screen hidden story chapter" id="chapter5">
+
+        <div class="story-container">
+
+            <img src="img/foto5.jpg">
+
+            <div class="text-box">
+
+                <h2>Eres mi efecto mariposa favorito ❤️</h2>
+
+                <p class="typewriter">
+
+                    No importa dónde estemos.
+                    Mientras sea contigo...
+                    Desde que llegaste, cada pequeño detalle de mi vida se volvió más bonito. 
+                    Eres mi efecto mariposa favorito.
+
+                </p>
+
+            </div>
+
+            <div class="navigation">
+
+                <button class="previous">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                </button>
+
+                <span class="pageIndicator">
+
+                    5 / 5
+
+                </span>
+
+                <button class="next">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALERIA -->
+
+    <section class="screen hidden" id="gallery">
+
+        <h1>
+
+            Nuestros recuerdos ❤️
+
+        </h1>
+
+        <div class="gallery-grid">
+
+            <img src="img/gallery/1.jpg" data-text="Nuestro primer recuerdo ❤️">
+
+            <img src="img/gallery/2.jpg" data-text="Ese día tan especial">
+
+            <img src="img/gallery/3.jpg">
+
+            <img src="img/gallery/4.jpg">
+
+            <img src="img/gallery/5.jpg">
+
+            <img src="img/gallery/6.jpg">
+
+            <img src="img/gallery/7.jpg">
+
+            <img src="img/gallery/8.jpg">
+
+            <img src="img/gallery/9.jpg">
+            <img src="img/gallery/10.jpg">
+            <img src="img/gallery/11.jpg">
+            <img src="img/gallery/12.jpg">
+
+
+        </div>
+
+        <div class="ending">
+
+            <h2>
+
+                Nuestra historia aún no termina...
+
+            </h2>
+
+            <p>
+
+                Cada día contigo escribe un nuevo capítulo.
+
+                Gracias por regalarme tantos momentos hermosos.
+
+            </p>
+
+            <h1>
+
+                ❤️
+
+                Continuará...
+
+                ❤️
+
+            </h1>
+
+        </div>
+
+    </section>
+
+    <!-- Lightbox -->
+
+    <div id="lightbox">
+
+        <span id="closeLightbox">&times;</span>
+        <img id="lightboxImg">
+        <p id="lightboxText"></p>
+    </div>
+
+    <!-- Reproductor -->
+
+    <div id="musicPlayer">
+
+        <button id="playPause">
+
+            <i class="fa-solid fa-play"></i>
+
+        </button>
+
+        <span>
+
+            Nuestra Canción ❤️
+
+        </span>
+
+    </div>
+
+    <!-- Script -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
